@@ -1,0 +1,16 @@
+{
+  "name": "Kanmani's Day",
+  "short_name": "Kanmani",
+  "description": "Karen's little task garden 💖",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff2f7",
+  "theme_color": "#ff6f9c",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
